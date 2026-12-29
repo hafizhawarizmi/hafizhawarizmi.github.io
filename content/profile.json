@@ -1,0 +1,32 @@
+{
+  "name": "Muhammad Hafiz Hawarizmi",
+  "short_name": "Hafiz Hawarizmi",
+  "headline": "Cybersecurity Professional | Blue Team · IT Security · GRC",
+  "hero_title": "Securing systems.",
+  "hero_emphasis": "Building trust.",
+  "hero_intro": "I’m Hafiz — a cybersecurity professional working across Blue Team operations, IT security, and technology risk. I turn security requirements into practical controls, clearer processes, and stronger security awareness.",
+  "about_lead": "I enjoy connecting the technical and organizational sides of security.",
+  "about_paragraphs": [
+    "My experience spans security operations, security monitoring, vulnerability assessment, IT audit, and information security governance. I have worked with security teams and business stakeholders to improve visibility, assess controls, communicate risks, and make security practices easier to apply in day-to-day operations.",
+    "I’m especially interested in building resilient security programs where people, processes, and technology work together."
+  ],
+  "focus": "Blue Team · IT Security · GRC",
+  "location": "Indonesia",
+  "linkedin_url": "https://www.linkedin.com/",
+  "github_url": "https://github.com/hafizhawarizmi",
+  "availability_label": "AVAILABLE FOR CONNECTION",
+  "about_facts": [
+    {
+      "title": "Operations mindset",
+      "description": "Monitoring, triage, investigation, and security improvement."
+    },
+    {
+      "title": "Risk-aware thinking",
+      "description": "Control assessment, audit support, and security governance."
+    },
+    {
+      "title": "Security communication",
+      "description": "Awareness initiatives and practical guidance for employees."
+    }
+  ]
+}
