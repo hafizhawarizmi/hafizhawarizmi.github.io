@@ -1,0 +1,71 @@
+{
+  "groups": [
+    {
+      "kicker": "01 / DEFENSE",
+      "title": "SOC & Blue Team",
+      "description": "Security event monitoring, alert analysis, log investigation, incident escalation, and security reporting.",
+      "tags": [
+        "SIEM",
+        "Log Analysis",
+        "Incident Triage",
+        "Threat Monitoring"
+      ]
+    },
+    {
+      "kicker": "02 / PROTECTION",
+      "title": "IT Security",
+      "description": "Endpoint protection, firewall administration, web filtering, data protection, and security troubleshooting.",
+      "tags": [
+        "Firewall",
+        "EDR",
+        "DLP",
+        "MDM"
+      ]
+    },
+    {
+      "kicker": "03 / ASSESSMENT",
+      "title": "Vulnerability Assessment",
+      "description": "Vulnerability scanning, security testing support, findings analysis, and remediation recommendations.",
+      "tags": [
+        "Nessus",
+        "VAPT",
+        "OWASP",
+        "Risk Rating"
+      ]
+    },
+    {
+      "kicker": "04 / GOVERNANCE",
+      "title": "IT GRC & Audit",
+      "description": "IT general controls, cybersecurity maturity, policy and procedure reviews, and control mapping.",
+      "tags": [
+        "ISO 27001",
+        "COBIT",
+        "ITGC",
+        "NIST"
+      ]
+    },
+    {
+      "kicker": "05 / PEOPLE",
+      "title": "Security Awareness",
+      "description": "Phishing simulations, awareness campaigns, training delivery, and practical security education.",
+      "tags": [
+        "GoPhish",
+        "Awareness",
+        "Training",
+        "Phishing"
+      ]
+    },
+    {
+      "kicker": "06 / PLATFORMS",
+      "title": "Tools & Technologies",
+      "description": "Experience with security platforms and infrastructure used for monitoring, protection, and assessment.",
+      "tags": [
+        "Elastic SIEM",
+        "Wazuh",
+        "Fortinet",
+        "Imperva",
+        "Splunk"
+      ]
+    }
+  ]
+}

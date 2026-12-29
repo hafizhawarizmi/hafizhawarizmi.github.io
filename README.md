@@ -1,28 +1,61 @@
-# Hafiz Hawarizmi — Cybersecurity Portfolio
+# Hafiz Hawarizmi — Cybersecurity Portfolio + Decap CMS
 
-A responsive, single-page portfolio website built with HTML and CSS for GitHub Pages.
+This version keeps the original dark portfolio design and moves editable content into JSON files managed through Decap CMS.
 
-## Deploy to GitHub Pages
+## What can be edited in the dashboard?
 
-1. Create a **public** GitHub repository named `hafizhawarizmi.github.io`.
-2. Upload `index.html` and `style.css` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. Visit https://hafizhawarizmi.github.io after deployment completes.
+Open `https://hafizhawarizmi.github.io/admin/` after deployment. The CMS has sections for:
 
-## Before publishing
+- Profile & About
+- Work Experience
+- Certifications
+- Projects & Labs
+- Skills & Technologies
+- Education
+- Contact & Social Links
 
-Please update these placeholders in `index.html`:
-- LinkedIn URL: replace `https://www.linkedin.com/` with your actual profile URL.
-- Email: replace `your.email@example.com` with your preferred public contact email.
-- Certification titles and issuers: verify each credential's exact official title and add public verification links.
-- Project content: add your own lab screenshots, findings, and repository links. The project cards currently describe suggested portfolio topics, not proof that each lab has been completed.
-- Review employment dates and descriptions for accuracy and public disclosure approval.
+The public website reads the JSON files in `content/`. You no longer need to edit HTML for normal content changes.
 
-## Files
+## Install / update on GitHub Pages
 
-- `index.html` — page content and navigation
-- `style.css` — responsive styling and visual design
+1. Download and extract this package.
+2. In your repository `hafizhawarizmi.github.io`, upload the **contents** of this folder to the repository root (not the containing folder). Replace `index.html` and `style.css`; add `script.js`, `admin/`, and `content/`.
+3. Commit the changes to the `main` branch.
+4. Wait for GitHub Pages to deploy.
+5. Visit `https://hafizhawarizmi.github.io` to check the public portfolio.
 
-No build tools or frameworks are required.
+## Important: authentication is a separate setup step
+
+GitHub Pages is static hosting and cannot safely hold a GitHub OAuth client secret. Decap CMS needs a secure OAuth handler for the GitHub backend. The config is intentionally set to a placeholder:
+
+`base_url: https://YOUR-OAUTH-PROXY.example.com`
+
+Before login can work, deploy an OAuth proxy (for example, the Cloudflare Worker template linked in the official Decap docs), create a GitHub OAuth App, and replace the placeholder with your deployed proxy hostname. Set the GitHub OAuth App Homepage URL to the proxy URL and its callback URL to the same URL plus `/callback`. Store the OAuth client secret only as a Worker secret/environment variable, never in this repository or `config.yml`.
+
+Official setup guide: https://decapcms.org/docs/backends-overview/ (see “Using Github with an OAuth Proxy”). Cloudflare Worker template: https://github.com/sterlingwes/decap-proxy
+
+The CMS is not private merely because the admin URL is obscure. GitHub authentication and repository write permissions are the access control. Only authorize the GitHub account(s) that should edit this repository.
+
+## Content accuracy and privacy checklist
+
+- Verify certification names, issuers, dates, and verification URLs before publishing.
+- Replace the LinkedIn and email placeholders in Profile & About / Contact.
+- Current project entries are explicitly labelled as lab/research outlines. Update status and evidence only after you have actually completed the work.
+- Do not publish company-confidential details, customer names, internal IPs, screenshots containing personal data, credentials, or security findings without authorization.
+
+## File structure
+
+- `index.html` — public portfolio structure
+- `style.css` — visual design
+- `script.js` — loads and renders the JSON content
+- `content/*.json` — portfolio content edited by the CMS
+- `admin/index.html` — Decap CMS application
+- `admin/config.yml` — CMS backend and editor fields
+
+## Local preview
+
+Because the website fetches JSON files, run a local static server from this folder (do not open `index.html` as a `file://` URL). For example, with Python installed:
+
+`python -m http.server 8000`
+
+Then open `http://localhost:8000`. The CMS GitHub login still requires the configured OAuth proxy.

@@ -1,0 +1,72 @@
+{
+  "items": [
+    {
+      "category": "HOME LAB · SECURITY MONITORING",
+      "title": "Wazuh SIEM — Deployment & Monitoring Lab",
+      "description": "Build an all-in-one Wazuh environment to explore endpoint visibility, log collection, security alerting, and dashboard-based monitoring. Document installation, configuration, test events, and investigation notes.",
+      "status": "LAB OUTLINE",
+      "tools": [
+        "Wazuh",
+        "Ubuntu Server",
+        "VirtualBox",
+        "SIEM"
+      ],
+      "url": "",
+      "image": ""
+    },
+    {
+      "category": "VULNERABILITY MANAGEMENT · LAB",
+      "title": "Nessus Vulnerability Assessment",
+      "description": "Practice vulnerability scanning in an authorized lab environment, review findings by severity and exposure, and prepare a remediation-focused report with clear technical context.",
+      "status": "LAB OUTLINE",
+      "tools": [
+        "Nessus",
+        "Vulnerability Assessment",
+        "Remediation"
+      ],
+      "url": "",
+      "image": ""
+    },
+    {
+      "category": "SECURITY AWARENESS · PRACTICE",
+      "title": "GoPhish — Phishing Simulation",
+      "description": "Explore a controlled phishing simulation workflow, including campaign planning, template design, safe test execution, measurement, and awareness recommendations. No real employee or company data is included.",
+      "status": "PRACTICE OUTLINE",
+      "tools": [
+        "GoPhish",
+        "Awareness",
+        "Email Security"
+      ],
+      "url": "",
+      "image": ""
+    },
+    {
+      "category": "FRAMEWORK · CONTROL MAPPING",
+      "title": "ISO/IEC 27001:2022 — Control Mapping Notes",
+      "description": "Create a learning-oriented mapping of information security risks, policies, operational practices, and selected Annex A controls. Focus on how controls can be evidenced and monitored.",
+      "status": "RESEARCH OUTLINE",
+      "tools": [
+        "ISO 27001",
+        "Risk",
+        "Annex A",
+        "GRC"
+      ],
+      "url": "",
+      "image": ""
+    },
+    {
+      "category": "NETWORK SECURITY · LAB",
+      "title": "Network Security & Firewall Concepts",
+      "description": "Document network segmentation concepts, firewall rule principles, traffic visibility, and defensive configuration practices using a safe test environment.",
+      "status": "LAB OUTLINE",
+      "tools": [
+        "Firewall",
+        "Network Security",
+        "Hardening"
+      ],
+      "url": "",
+      "image": ""
+    }
+  ],
+  "note": "These entries are suggested portfolio topics and lab outlines. Add your own screenshots, configurations, test evidence, and findings before presenting a project as completed."
+}

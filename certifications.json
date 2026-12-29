@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "acronym": "CEH",
+      "name": "Certified Ethical Hacker",
+      "issuer": "EC-Council",
+      "url": "",
+      "year": ""
+    },
+    {
+      "acronym": "CRTA",
+      "name": "Certified Red Team Analyst",
+      "issuer": "RedTeam Leaders",
+      "url": "",
+      "year": ""
+    },
+    {
+      "acronym": "CIHE",
+      "name": "CIHE",
+      "issuer": "",
+      "url": "",
+      "year": ""
+    },
+    {
+      "acronym": "CBTP",
+      "name": "CBTP",
+      "issuer": "",
+      "url": "",
+      "year": ""
+    },
+    {
+      "acronym": "CNSP",
+      "name": "CNSP",
+      "issuer": "",
+      "url": "",
+      "year": ""
+    },
+    {
+      "acronym": "CAP",
+      "name": "CAP",
+      "issuer": "",
+      "url": "",
+      "year": ""
+    },
+    {
+      "acronym": "CBP",
+      "name": "CBP",
+      "issuer": "",
+      "url": "",
+      "year": ""
+    },
+    {
+      "acronym": "CCSP–AWS",
+      "name": "CCSP – AWS",
+      "issuer": "SecOps Group",
+      "url": "",
+      "year": ""
+    },
+    {
+      "acronym": "ISO",
+      "name": "ISO/IEC 27001:2022 Information Security Associate",
+      "issuer": "Skillfront",
+      "url": "",
+      "year": ""
+    },
+    {
+      "acronym": "CSEDP",
+      "name": "CSEDP",
+      "issuer": "SecOps Group",
+      "url": "",
+      "year": ""
+    },
+    {
+      "acronym": "CCEP",
+      "name": "CCEP",
+      "issuer": "RedTeam Leaders",
+      "url": "",
+      "year": ""
+    }
+  ],
+  "note": "Verify the exact full credential titles, issuers, and public verification URLs before publishing."
+}

@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "date": "NOV 2025 — PRESENT",
+      "role": "Senior IT Security Executive",
+      "type": "IT SECURITY",
+      "company": "Everbest Group",
+      "location": "Jakarta, Indonesia",
+      "highlights": [
+        "Develop and socialize information security procedures and operational guidance, referencing ISO/IEC 27001 practices.",
+        "Support security awareness and phishing simulation initiatives for head office and retail employees.",
+        "Administer and improve endpoint, data protection, mobile device, firewall, and web-filtering security controls.",
+        "Coordinate security technology evaluation, vendor assessment, and proof-of-concept activities.",
+        "Support governance and control improvements across access management, change management, backup, patching, and cybersecurity."
+      ]
+    },
+    {
+      "date": "MAR 2025 — NOV 2025",
+      "role": "Senior Technology Risk Consultant",
+      "type": "IT GRC / AUDIT",
+      "company": "RSM Indonesia",
+      "location": "Jakarta, Indonesia",
+      "highlights": [
+        "Performed cybersecurity, IT general controls, and technology risk assessments.",
+        "Supported ISO/IEC 27001 certification readiness and information security maturity assessments.",
+        "Reviewed controls covering access, change management, IT operations, SDLC, cybersecurity, and business continuity.",
+        "Contributed to VAPT and security assessment engagements, including findings analysis and reporting.",
+        "Applied relevant practices and criteria from COBIT, NIST, ISO 27001, and applicable regulatory requirements."
+      ]
+    },
+    {
+      "date": "OCT 2022 — MAR 2025",
+      "role": "Security Analyst",
+      "type": "SOC / BLUE TEAM",
+      "company": "PT Defender Nusa Semesta (Defenxor)",
+      "location": "Jakarta, Indonesia",
+      "highlights": [
+        "Monitored security events and log availability across customer environments using SIEM platforms.",
+        "Analyzed alerts and cases, performed initial investigation, and escalated relevant findings in line with SOC procedures.",
+        "Conducted vulnerability assessment activities and prepared security monitoring reports.",
+        "Supported WAF monitoring and onboarding activities, plus investigations involving cloud, network, and endpoint security technologies.",
+        "Contributed to SOC documentation, operational procedures, and continuous monitoring improvements."
+      ]
+    }
+  ]
+}
