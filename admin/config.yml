@@ -4,7 +4,7 @@ backend:
   branch: main
   # Configure a separate OAuth proxy (e.g. Cloudflare Worker) before login.
   # Replace this URL with your deployed proxy hostname; never put OAuth secrets here.
-  base_url: https://hafiz-portfolio-oauth.hafizhawarizmi06.workers.dev/
+  base_url: https://hafiz-portfolio-oauth.hafizhawarizmi06.workers.dev
   auth_endpoint: /auth
 
 media_folder: "uploads"
