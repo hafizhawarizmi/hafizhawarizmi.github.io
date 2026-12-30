@@ -8,29 +8,35 @@
         "SIEM",
         "Log Analysis",
         "Incident Triage",
-        "Threat Monitoring"
+        "Threat Monitoring",
+        "corelation rules"
       ]
     },
     {
       "kicker": "02 / PROTECTION",
       "title": "IT Security",
-      "description": "Endpoint protection, firewall administration, web filtering, data protection, and security troubleshooting.",
+      "description": "Endpoint protection, firewall administration, web filtering, data protection, WAF configuration, and security troubleshooting.",
       "tags": [
         "Firewall",
         "EDR",
         "DLP",
-        "MDM"
+        "MDM",
+        "WAF"
       ]
     },
     {
       "kicker": "03 / ASSESSMENT",
-      "title": "Vulnerability Assessment",
+      "title": "Vulnerability Assessment & Penetration Testing",
       "description": "Vulnerability scanning, security testing support, findings analysis, and remediation recommendations.",
       "tags": [
         "Nessus",
-        "VAPT",
+        "Burp suite",
         "OWASP",
-        "Risk Rating"
+        "Risk Rating",
+        "Linux",
+        "Hydra",
+        "Nmap",
+        "etc"
       ]
     },
     {
@@ -41,7 +47,9 @@
         "ISO 27001",
         "COBIT",
         "ITGC",
-        "NIST"
+        "NIST",
+        "PDP",
+        "etc"
       ]
     },
     {
@@ -64,7 +72,12 @@
         "Wazuh",
         "Fortinet",
         "Imperva",
-        "Splunk"
+        "Splunk",
+        "Gophish",
+        "Crowdstrike",
+        "Manage Engine",
+        "Sealsuites",
+        "ETC"
       ]
     }
   ]
