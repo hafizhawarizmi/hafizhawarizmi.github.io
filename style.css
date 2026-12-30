@@ -6,20 +6,25 @@
 
 .project-link a{display:inline-block;color:var(--green);font-size:10px;margin-right:12px}.project-link a:hover{text-decoration:underline}.content-error{max-width:1160px;margin:25px auto;padding:15px;border:1px solid #9b6b42;color:#f0c28d;background:#241c18;font-size:12px}
 
+
 /* Hero profile photo */
 .hero-photo-wrap {
   position: relative;
   width: 100%;
-  height: 390px;
+  height: 430px;
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
 }
 
 .hero-photo-orbit {
   position: absolute;
-  width: 310px;
-  height: 310px;
+  width: 340px;
+  height: 340px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   border: 1px solid rgba(140,240,189,.35);
   border-radius: 50%;
   box-shadow: 0 0 60px rgba(140,240,189,.08);
@@ -28,23 +33,25 @@
 .hero-photo {
   position: relative;
   z-index: 1;
-  width: 270px;
-  height: 330px;
-  object-fit: cover;
-  object-position: center top;
-  border-radius: 140px 140px 12px 12px;
-  border: 1px solid rgba(140,240,189,.35);
+  width: 320px;
+  height: 390px;
+  object-fit: contain;
+  object-position: center center;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
 }
 
 .hero-photo-label {
   position: absolute;
   z-index: 2;
-  bottom: 10px;
+  bottom: 18px;
   right: 0;
   display: grid;
-  gap: 5px;
+  gap: 6px;
   padding: 12px 15px;
-  background: #111d2d;
+  background: rgba(11,18,32,.94);
   border: 1px solid rgba(140,240,189,.3);
   border-radius: 5px;
   font-family: var(--mono);
@@ -62,16 +69,16 @@
 
 @media (max-width: 650px) {
   .hero-photo-wrap {
-    height: 340px;
-  }
-
-  .hero-photo {
-    width: 230px;
-    height: 280px;
+    height: 360px;
   }
 
   .hero-photo-orbit {
-    width: 260px;
-    height: 260px;
+    width: 280px;
+    height: 280px;
+  }
+
+  .hero-photo {
+    width: 280px;
+    height: 330px;
   }
 }
