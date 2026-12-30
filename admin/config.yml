@@ -88,7 +88,7 @@ collections:
               - { label: Status, name: status, widget: string }
               - { label: Tools / Tags, name: tools, widget: list, field: { label: Tool, name: tool, widget: string } }
               - { label: Project URL, name: url, widget: string, required: false }
-              - { label: Evidence Image URL, name: image, widget: string, required: false }
+              - { label: Project Image, name: image, widget: image, required: false }
           - { label: Portfolio Note, name: note, widget: text, required: false }
       - name: skills
         label: Skills & Technologies
