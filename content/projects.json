@@ -66,6 +66,12 @@
       ],
       "url": "",
       "image": ""
+    },
+    {
+      "title": "Mastering Gophish: An End-to-End Guide to Phishing Simulations",
+      "category": "SECURITY AWARENESS - PISHING",
+      "description": "ASD",
+      "status": "ASD"
     }
   ],
   "note": "These entries are suggested portfolio topics and lab outlines. Add your own screenshots, configurations, test evidence, and findings before presenting a project as completed."
