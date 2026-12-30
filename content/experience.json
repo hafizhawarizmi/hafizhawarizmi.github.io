@@ -7,25 +7,35 @@
       "company": "Everbest Group",
       "location": "Jakarta, Indonesia",
       "highlights": [
-        "Develop and socialize information security procedures and operational guidance, referencing ISO/IEC 27001 practices.",
-        "Support security awareness and phishing simulation initiatives for head office and retail employees.",
-        "Administer and improve endpoint, data protection, mobile device, firewall, and web-filtering security controls.",
-        "Coordinate security technology evaluation, vendor assessment, and proof-of-concept activities.",
-        "Support governance and control improvements across access management, change management, backup, patching, and cybersecurity."
+        "Developed and socialized 10+ IT Security Standard Operating Procedures (SOPs) to improve security governance and operational consistency based on ISO 27001 refference.",
+        "Led phishing simulation using GoPhish, Sibermate and security awareness campaigns for 500+ employees across Head Office everbest and retail stores.",
+        "Managed FortiGate firewall operations, including security policy management, web filtering, threat mitigation, and troubleshooting.",
+        "Administered and optimized Sealsuite DLP, MDM, and EDR platforms to enhance endpoint and data security.",
+        "Designed and enforced DLP policies to prevent sensitive data exposure",
+        "Managed mobile device security through MDM, including enrollment, policy enforcement, and application control.",
+        "Coordinated IT Security vendor assessments, POCs, and procurement activities.",
+        "Strengthened IT Security Governance by implementing COBIT and ISO 27001-based controls covering Change Management, Access, Control, Backup & Recovery, Patch Management, and Cybersecurity processes.",
+        "Conduct CCTV monitoring, troubleshooting, and reporting for 70+ Everbest, EVB, and Tracce retail stores across Indonesia, ensuring CCTV system availability and operational reliability.",
+        "Perform monitoring, troubleshooting, and reporting of backup and restoration activities for Cegid, Lark We Support, Application Servers, and Reporting Servers.",
+        "Monitor backup logs and maintain system log retention policies for 3-day, 7-day, and 30-day retention periods to support data recovery, system monitoring, and operational continuity.",
+        "Perform Vulnerability Assessment and Penetration Testing (VAPT) using a Grey Box Testing methodology across critical IT infrastructure, including Web Application Servers, ESJ Master, Domain Controllers, Project Management Servers, and Data Application Servers.",
+        "Analyze security vulnerabilities, document assessment findings, and provide technical recommendations to improve infrastructure security and mitigate potential risks."
       ]
     },
     {
       "date": "MAR 2025 — NOV 2025",
       "role": "Senior Technology Risk Consultant",
-      "type": "IT GRC / AUDIT",
+      "type": "IT GRC / IT AUDIT",
       "company": "RSM Indonesia",
       "location": "Jakarta, Indonesia",
       "highlights": [
-        "Performed cybersecurity, IT general controls, and technology risk assessments.",
-        "Supported ISO/IEC 27001 certification readiness and information security maturity assessments.",
-        "Reviewed controls covering access, change management, IT operations, SDLC, cybersecurity, and business continuity.",
-        "Contributed to VAPT and security assessment engagements, including findings analysis and reporting.",
-        "Applied relevant practices and criteria from COBIT, NIST, ISO 27001, and applicable regulatory requirements."
+        "Led Vulnerability Assessments for audits of Payment Service Providers (PJP).\n",
+        "Led Penetration Testing Infrastructure engagements for Payment Service Provider (PJP) audits.",
+        "Led IT General Controls (ITGC) Audits to support finance application reviews, focusing on Policy & Procedure Controls, Change Management, Access Management, Computer Operations, SDLC, Cybersecurity, and Business Continuity & Disaster Recovery (BCDR).",
+        "Prepared and reviewed Management Letters for IT General Control audit findings, providing improvement recommendations to address control weaknesses, ensure compliance with internal policies, and enhance the overall effectiveness of IT governance and control processes.",
+        "Developed Audit Programs for Stock Trading Applications based on COBIT, SOX, NIST, ISO 27001, OJK regulations, and IDX (BEI) rules, to ensure IT governance, data security, and system compliance with both industry standards and capital market regulatory requirements.",
+        "Conducted IT Governance Reviews and Assessments for stock trading applications, using frameworks and standards such as COBIT, SOX, NIST, ISO 27001, OJK regulations, and IDX (BEI) rules.",
+        "Developed and reviewed proposals for ISO 27001 implementation, Vulnerability Assessment & Penetration Testing (VAPT), NIST-based Audits, and Personal Data Protection (PDP) Gap Assessments."
       ]
     },
     {
@@ -35,11 +45,18 @@
       "company": "PT Defender Nusa Semesta (Defenxor)",
       "location": "Jakarta, Indonesia",
       "highlights": [
-        "Monitored security events and log availability across customer environments using SIEM platforms.",
-        "Analyzed alerts and cases, performed initial investigation, and escalated relevant findings in line with SOC procedures.",
-        "Conducted vulnerability assessment activities and prepared security monitoring reports.",
-        "Supported WAF monitoring and onboarding activities, plus investigations involving cloud, network, and endpoint security technologies.",
-        "Contributed to SOC documentation, operational procedures, and continuous monitoring improvements."
+        "Monitored cybersecurity events and security logs for corporate customers using Elastic SIEM, Defenxor SIEM, and Splunk.",
+        "Analyzed SIEM alerts, alarms, and cases to identify potential threats, validate security incidents, conduct threat hunting, and escalate suspicious activities to relevant stakeholders.",
+        "Monitored log availability and security status across customer environments to support continuous security monitoring.",
+        "Managed Imperva Web Application Firewall (WAF), including domain onboarding, security policy configuration, IP whitelisting and blocking, URL decommissioning, and troubleshooting.",
+        "Conducted log analysis and forensic investigations to identify suspicious activities and support security incident response.",
+        "Performed vulnerability assessments using Nessus and assisted customers with security incidents, endpoint remediation, and compromised device recovery.",
+        "Developed SIEM detection rules and directives based on malicious events to improve threat detection and alerting capabilities.",
+        "Created SIEM dashboards and visualizations to enhance monitoring visibility and operational efficiency.",
+        "Coordinated security incident notifications and escalations through SOC tickets, ensuring timely communication with relevant users and technical teams.",
+        "Prepared periodic security monitoring reports covering alerts, incidents, investigation findings, and SOC operational activities.",
+        "Supported onsite security monitoring, security assessments, and incident handling for enterprise customers.",
+        "Performed SOC operations in accordance with established security policies and procedures across multiple customer environments."
       ]
     }
   ]
