@@ -7,7 +7,7 @@
 .project-link a{display:inline-block;color:var(--green);font-size:10px;margin-right:12px}.project-link a:hover{text-decoration:underline}.content-error{max-width:1160px;margin:25px auto;padding:15px;border:1px solid #9b6b42;color:#f0c28d;background:#241c18;font-size:12px}
 
 
-/* Hero profile photo - rectangular frame */
+/* Hero profile photo - full frame */
 .hero-photo-wrap {
   position: relative;
   width: 100%;
@@ -16,7 +16,8 @@
   align-items: flex-end;
   justify-content: center;
   overflow: hidden;
-  border: 1px solid rgba(140,240,189,.25);
+  box-sizing: border-box;
+  border: 1px solid rgba(140,240,189,.35);
   border-bottom: 2px solid rgba(140,240,189,.65);
   border-radius: 8px;
   background: linear-gradient(
@@ -31,44 +32,50 @@
 }
 
 .hero-photo {
-  position: relative;
+  position: absolute;
   z-index: 1;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
   width: 100%;
   height: 100%;
-  max-width: 360px;
+  max-width: none;
   object-fit: contain;
   object-position: center bottom;
   border: none;
   border-radius: 0;
   background: transparent;
   box-shadow: none;
-  transform: none;
 }
 
 .hero-photo-label {
   position: absolute;
-  z-index: 10;
-  bottom: 45px;
-  right: 15px;
+  z-index: 5;
+  bottom: 24px;
+  right: 20px;
   display: grid;
-  gap: 6px;
-  padding: 12px 15px;
+  gap: 8px;
+  padding: 16px 20px;
   background: rgba(11,18,32,.98);
   border: 1px solid rgba(140,240,189,.6);
-  border-radius: 5px;
+  border-radius: 6px;
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 10px;
+  line-height: 1.5;
   box-shadow: 0 8px 25px rgba(0,0,0,.35);
   box-sizing: border-box;
+  max-width: calc(100% - 40px);
 }
 
 .hero-photo-label span {
   color: var(--green);
+  font-size: 10px;
 }
 
 .hero-photo-label strong {
   color: #fff;
-  font-size: 9px;
+  font-size: 11px;
+  line-height: 1.5;
 }
 
 @media (max-width: 650px) {
@@ -77,11 +84,14 @@
   }
 
   .hero-photo {
-    max-width: 300px;
+    width: 100%;
+    height: 100%;
   }
 
   .hero-photo-label {
-    bottom: 25px;
-    right: 10px;
+    bottom: 18px;
+    right: 12px;
+    padding: 13px 15px;
+    max-width: calc(100% - 24px);
   }
 }
