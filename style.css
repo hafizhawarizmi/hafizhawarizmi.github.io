@@ -48,7 +48,7 @@
 .hero-photo-label {
   position: absolute;
   z-index: 3;
-  bottom: 18px;
+  bottom: 35px;
   right: 15px;
   display: grid;
   gap: 6px;
@@ -80,7 +80,7 @@
   }
 
   .hero-photo-label {
-    bottom: 12px;
+    bottom: 25px;
     right: 10px;
   }
 }
