@@ -7,49 +7,49 @@
 .project-link a{display:inline-block;color:var(--green);font-size:10px;margin-right:12px}.project-link a:hover{text-decoration:underline}.content-error{max-width:1160px;margin:25px auto;padding:15px;border:1px solid #9b6b42;color:#f0c28d;background:#241c18;font-size:12px}
 
 
-/* Hero profile photo */
+/* Hero profile photo - rectangular frame */
 .hero-photo-wrap {
   position: relative;
   width: 100%;
   height: 450px;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
   overflow: hidden;
+  border: 1px solid rgba(140,240,189,.25);
+  border-bottom: 2px solid rgba(140,240,189,.65);
+  border-radius: 8px;
+  background: linear-gradient(
+    180deg,
+    rgba(17,29,45,.15),
+    rgba(17,29,45,.65)
+  );
 }
 
 .hero-photo-orbit {
-  position: absolute;
-  width: 400px;
-  height: 400px;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  border: 1px solid rgba(140,240,189,.35);
-  border-radius: 50%;
-  box-shadow: 0 0 60px rgba(140,240,189,.08);
+  display: none;
 }
 
 .hero-photo {
   position: relative;
   z-index: 1;
-  width: 340px;
-  height: 410px;
-  max-width: 100%;
+  width: 100%;
+  height: 100%;
+  max-width: 360px;
   object-fit: contain;
-  object-position: center center;
+  object-position: center bottom;
   border: none;
   border-radius: 0;
   background: transparent;
   box-shadow: none;
-  transform: translateY(-5px);
+  transform: none;
 }
 
 .hero-photo-label {
   position: absolute;
   z-index: 3;
-  bottom: 35px;
-  right: 12px;
+  bottom: 18px;
+  right: 15px;
   display: grid;
   gap: 6px;
   padding: 12px 15px;
@@ -70,27 +70,17 @@
   font-size: 9px;
 }
 
-.hero-photo-label span {
-  color: var(--green);
-}
-
-.hero-photo-label strong {
-  color: #fff;
-  font-size: 9px;
-}
-
 @media (max-width: 650px) {
   .hero-photo-wrap {
-    height: 360px;
-  }
-
-  .hero-photo-orbit {
-    width: 310px;
-    height: 310px;
+    height: 380px;
   }
 
   .hero-photo {
-    width: 270px;
-    height: 320px;
+    max-width: 300px;
+  }
+
+  .hero-photo-label {
+    bottom: 12px;
+    right: 10px;
   }
 }
